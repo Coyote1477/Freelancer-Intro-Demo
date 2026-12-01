@@ -1,3 +1,1 @@
-The web simulates a introduction about a freelancer profile. 
-As a first webpage, simplicity abounds.
-It is written only with HTML.
+A simple introduction page for a freelancer profile. As my first web page, it keeps things minimal and is built with plain HTML only.
